@@ -1,0 +1,80 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "-QsQeJT1fLKENzhZV5NRreojWP8",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "lxEv7lTwC4bm-EJN_dKOk-HVBWY",
+      "id": "rjE-4z4Q2gI",
+      "snippet": {
+        "publishedAt": "2022-10-23T01:06:06Z",
+        "channelId": "UCk9m31ykXYJxO7uAl5p7ygQ",
+        "title": "Chen Hsong at Kshow 2022 - Speed Pack II and Mk6.6 Introduction",
+        "description": "Chen Hsong Group is fully prepared and will display two specific machines at booth B43 in Hall 13. The new MK6.6 servo injection moulding machine and the new SPEED-PACK II high-speed packaging machine, complete with world-class auxiliary equipment, will be fully operational on-site, demonstrating key injection moulding solutions that help global customers improve output value, efficiency, and quality with lower energy consumption.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rjE-4z4Q2gI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rjE-4z4Q2gI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rjE-4z4Q2gI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rjE-4z4Q2gI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rjE-4z4Q2gI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chen Hsong",
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Chen Hsong at Kshow 2022 - Speed Pack II and Mk6.6 Introduction",
+          "description": "Chen Hsong Group is fully prepared and will display two specific machines at booth B43 in Hall 13. The new MK6.6 servo injection moulding machine and the new SPEED-PACK II high-speed packaging machine, complete with world-class auxiliary equipment, will be fully operational on-site, demonstrating key injection moulding solutions that help global customers improve output value, efficiency, and quality with lower energy consumption."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT3M26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "unlisted",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2590",
+        "likeCount": "15",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

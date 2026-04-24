@@ -1,0 +1,1675 @@
+# Copyright (C) 2023 ThemeGrill
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WebShop 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/webshop\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2023-03-28T13:14:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.6.0\n"
+"X-Domain: webshop\n"
+
+#. Theme Name of the theme
+msgid "WebShop"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+msgid "https://themegrill.com"
+msgstr ""
+
+#. Description of the theme
+msgid "The webShop is a WordPress theme with full WooCommerce Support developed by an experienced team from ThemeGrill. Fast, mobile-first design, highly customizable from colors to typography, SEO friendly, translation-ready, clean code, flexible widget areas, Gutenberg-based theme, and much more features that boost your eCommerce site. Check the demo at: https://themegrilldemos.com/webshop"
+msgstr ""
+
+#. Author of the theme
+msgid "ThemeGrill"
+msgstr ""
+
+#: 404.php:21
+msgid "404"
+msgstr ""
+
+#: 404.php:29
+msgid "Oops! Page not found"
+msgstr ""
+
+#: 404.php:42
+msgid "Try searching or go back to Home"
+msgstr ""
+
+#: 404.php:56
+msgid "Go back to Home"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:48
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:91
+msgid "Comments are closed."
+msgstr ""
+
+#: functions.php:58
+msgid "Primary"
+msgstr ""
+
+#: functions.php:59
+msgid "Secondary"
+msgstr ""
+
+#: functions.php:60
+msgid "Tertiary"
+msgstr ""
+
+#: functions.php:121
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:43
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:127
+msgid "Right Sidebar"
+msgstr ""
+
+#: functions.php:123
+msgid "Widgets added here will appear on the right sidebar of the page."
+msgstr ""
+
+#. translators: 1: Footer column number.
+#: functions.php:136
+msgid "Footer Column %1$d"
+msgstr ""
+
+#. translators: 1: Footer column number.
+#: functions.php:142
+msgid "Widgets added here will appear inside %1$d of footer"
+msgstr ""
+
+#: header.php:32
+msgid "Skip to content"
+msgstr ""
+
+#. translators: %s: Theme Name.
+#: inc/admin/class-webshop-dashboard.php:79
+msgid "%s Options"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:117
+msgid "Upload Logo"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:122
+msgid "Set Color"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:127
+msgid "Header Options"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:132
+msgid "Blog Options"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:137
+msgid "Footer Options"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:162
+msgid "Quick customize settings"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:179
+msgid "Starter Demo"
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:181
+msgid "You do not need to build your store from scratch, WebShop provides a starter demo site."
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:182
+msgid "Import demo site and start editing as you like."
+msgstr ""
+
+#: inc/admin/class-webshop-dashboard.php:183
+msgid "Install ThemeGrill Demo Importer plugin"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:304
+msgid "Browse:"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:305
+msgctxt "breadcrumbs aria label"
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:306
+msgid "Home"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:307
+msgid "404 Not Found"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:308
+msgid "Archives"
+msgstr ""
+
+#. Translators: %s is the search query.
+#: inc/class-webshop-breadcrumb-trail.php:310
+msgid "Search results for: %s"
+msgstr ""
+
+#. Translators: %s is the page number.
+#: inc/class-webshop-breadcrumb-trail.php:312
+msgid "Page %s"
+msgstr ""
+
+#. Translators: %s is the page number.
+#: inc/class-webshop-breadcrumb-trail.php:314
+msgid "Comment Page %s"
+msgstr ""
+
+#. Translators: Minute archive title. %s is the minute time format.
+#: inc/class-webshop-breadcrumb-trail.php:316
+msgid "Minute %s"
+msgstr ""
+
+#. Translators: Weekly archive title. %s is the week date format.
+#: inc/class-webshop-breadcrumb-trail.php:318
+msgid "Week %s"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:763
+msgctxt "minute and hour archives time format"
+msgid "g:i a"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:779
+msgctxt "minute archives time format"
+msgid "i"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:795
+msgctxt "hour archives time format"
+msgid "g a"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:810
+#: inc/class-webshop-breadcrumb-trail.php:837
+#: inc/class-webshop-breadcrumb-trail.php:874
+#: inc/class-webshop-breadcrumb-trail.php:899
+#: inc/class-webshop-breadcrumb-trail.php:1236
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:811
+#: inc/class-webshop-breadcrumb-trail.php:875
+#: inc/class-webshop-breadcrumb-trail.php:1238
+msgctxt "monthly archives date format"
+msgid "F"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:812
+#: inc/class-webshop-breadcrumb-trail.php:1240
+msgctxt "daily archives date format"
+msgid "j"
+msgstr ""
+
+#: inc/class-webshop-breadcrumb-trail.php:838
+msgctxt "weekly archives date format"
+msgid "W"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:40
+msgid "Global"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:47
+msgid "Header"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:54
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:247
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:58
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:142
+msgid "Content"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:61
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:72
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:99
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:82
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:145
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:86
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:64
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:258
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:72
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:81
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:40
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:40
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:188
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:47
+msgid "Layout"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:89
+msgid "Container"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:98
+msgid "Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:108
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:116
+msgid "Base"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:124
+#: inc/customizer/options/global/class-webshop-customize-colors-options.php:67
+#: inc/customizer/options/global/class-webshop-customize-colors-options.php:77
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:136
+msgid "Headings"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:135
+msgid "Site Identity"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:143
+msgid "Primary Header"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:151
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:186
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:38
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:38
+msgid "General"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:160
+msgid "Search"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:169
+msgid "Header Actions"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:178
+msgid "Secondary Header"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:195
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:204
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:89
+msgid "Secondary Menu"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:213
+msgid "Header Button"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:221
+msgid "Page Header"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:233
+msgid "Blog"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:245
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:75
+msgid "Single Post"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:257
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:266
+msgid "Footer Column"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:274
+msgid "Footer Bar"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:282
+msgid "Scroll to Top"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:302
+msgid "Shop"
+msgstr ""
+
+#: inc/customizer/class-webshop-customizer-register-section-panel.php:310
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:105
+msgid "Single Product"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:186
+msgid "Thin 100"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:187
+msgid "Thin 100 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:188
+msgid "Extra-Light 200"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:189
+msgid "Extra-Light 200 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:190
+msgid "Light 300"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:191
+msgid "Light 300 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:192
+msgid "Regular 400"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:193
+msgid "Regular 400 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:194
+msgid "Medium 500"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:195
+msgid "Medium 500 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:196
+msgid "Semi-Bold 600"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:197
+msgid "Semi-Bold 600 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:198
+msgid "Bold 700"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:199
+msgid "Bold 700 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:200
+msgid "Extra-Bold 800"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:201
+msgid "Extra-Bold 800 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:202
+msgid "Black 900"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:203
+msgid "Black 900 Italic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:227
+msgid "Arabic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:228
+msgid "Bengali"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:229
+msgid "Chinese (Hong Kong)"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:230
+msgid "Chinese (Simplified)"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:231
+msgid "Chinese (Traditional)"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:232
+msgid "Cyrillic"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:233
+msgid "Cyrillic Extended"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:234
+msgid "Devanagari"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:235
+msgid "Greek"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:236
+msgid "Greek Extended"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:237
+msgid "Gujarati"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:238
+msgid "Gurmukhi"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:239
+msgid "Hebrew"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:240
+msgid "Japanese"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:241
+msgid "Kannada"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:242
+msgid "Khmer"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:243
+msgid "Korean"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:244
+msgid "Latin"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:245
+msgid "Latin Extended"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:246
+msgid "Malayalam"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:247
+msgid "Myanmar"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:248
+msgid "Oriya"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:249
+msgid "Sinhala"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:250
+msgid "Tamil"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:251
+msgid "Telugu"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:252
+msgid "Thai"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:253
+msgid "Tibetan"
+msgstr ""
+
+#: inc/customizer/core/class-webshop-fonts.php:254
+msgid "Vietnamese"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:42
+msgid "No file selected"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:94
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:108
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:92
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:48
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:48
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:99
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:285
+msgid "Background Color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:105
+msgid "Background Image"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:111
+msgid "No Image Selected"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:118
+msgid "Remove"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:125
+msgid "Select Image"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:132
+msgid "Background Repeat"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:136
+msgid "No Repeat"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:139
+msgid "Repeat All"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:142
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:145
+msgid "Repeat Vertically"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:150
+msgid "Background Position"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:154
+msgid "Left Top"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:157
+msgid "Left Center"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:160
+msgid "Left Bottom"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:163
+msgid "Right Top"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:166
+msgid "Right Center"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:169
+msgid "Right Bottom"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:172
+msgid "Center Top"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:175
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:270
+msgid "Center Center"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:178
+msgid "Center Bottom"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:183
+msgid "Background Size"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:187
+msgid "Cover"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:190
+msgid "Contain"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:193
+msgid "Auto"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:198
+msgid "Background Attachment"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:202
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:355
+msgid "Scroll"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/background/class-webshop-background-control.php:205
+msgid "Fixed"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:47
+msgid "Clear"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:48
+msgid "Clear color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:49
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:39
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:126
+msgid "Default"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:50
+msgid "Select default color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:51
+msgid "Select Color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/color/class-webshop-color-control.php:52
+msgid "Color value"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/date/class-webshop-date-control.php:59
+msgid "Select Date"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:97
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:161
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:38
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:58
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:109
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:161
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:190
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:242
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:303
+msgid "Color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:108
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:159
+msgid "Location"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:148
+msgid "Secondary Color"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:208
+msgid "Linear"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:211
+msgid "Radial"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:273
+msgid "Center Left"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:276
+msgid "Center Right"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:279
+msgid "Top Center"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:282
+msgid "Top Left"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:285
+msgid "Top Right"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:288
+msgid "Bottom Center"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:291
+msgid "Bottom Left"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/gradient/class-webshop-gradient-control.php:294
+msgid "Bottom Right"
+msgstr ""
+
+#. Translators: %1$s: Anchor tag open, %2$s: Customizer section name %3$s: Anchor tag close
+#: inc/customizer/core/custom-controls/navigate/class-webshop-navigate-control.php:67
+msgid "%1$s Click here to edit %2$s features %3$s"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/slider/class-webshop-slider-control.php:110
+msgid "Back to default"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:50
+msgid "Standard Fonts"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:51
+msgid "Google Fonts"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:58
+msgid "Custom Fonts"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:284
+msgid "Family"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:292
+msgid "Weight"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:301
+msgid "Subset(s)"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:316
+msgid "Size"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:408
+msgid "Line Height"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:500
+msgid "Letter Spacing"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:592
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:49
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:332
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:87
+msgid "Style"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:597
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:67
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:175
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:221
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:106
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:137
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:69
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:120
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:201
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:253
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:313
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:85
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:140
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:98
+msgid "Normal"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:600
+msgid "Italic"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:603
+msgid "Oblique"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:606
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:634
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:662
+msgid "Initial"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:609
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:637
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:665
+msgid "Inherit"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:617
+msgid "Transform"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:622
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:650
+msgid "None"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:625
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:628
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:631
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:645
+msgid "Decoration"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:653
+msgid "Underline"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:656
+msgid "Overline"
+msgstr ""
+
+#: inc/customizer/core/custom-controls/typography/class-webshop-typography-control.php:659
+msgid "Line Through"
+msgstr ""
+
+#. Translators: 1: Panel Title.
+#: inc/customizer/core/extend-customizer/class-webshop-wp-customize-section.php:69
+msgid "Customizing &#9656; %s"
+msgstr ""
+
+#: inc/customizer/core/extend-customizer/class-webshop-wp-customize-section.php:73
+msgid "Customizing"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:53
+msgid "Grid"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:54
+msgid "List"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:63
+msgid "Grid Style"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:68
+msgid "Overlay"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:82
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:176
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:226
+msgid "Column"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:86
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:135
+msgid "1"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:87
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:136
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:180
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:230
+msgid "2"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:101
+msgid "Highlight First Post"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:132
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:199
+msgid "Column Gap"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:162
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:215
+msgid "Row Gap"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:176
+msgid "Post"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:186
+msgid "Featured Image Size"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:197
+msgid "Excerpt Length"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:213
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:248
+#: template-parts/entry/entry-footer.php:19
+msgid "Read More"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:216
+msgid "CTA Text"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:241
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:37
+msgid "Post Elements"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:244
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:55
+msgid "Featured Image"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:245
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:56
+#: inc/customizer/options/header/class-webshop-customize-page-header-options.php:38
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:170
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:268
+msgid "Title"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:246
+msgid "Meta Tags"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:269
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:57
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:75
+msgid "Meta"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:272
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:92
+msgid "Author"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:273
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:93
+msgid "Date"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:274
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:94
+msgid "Category"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:275
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:95
+msgid "Comment"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:312
+msgid "Pagination"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:322
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:122
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:151
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:38
+#: inc/customizer/options/header/class-webshop-customize-page-header-options.php:48
+#: inc/customizer/options/header/class-webshop-customize-page-header-options.php:67
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:84
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:104
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:197
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:110
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:83
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:150
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:200
+msgid "Enable"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:335
+msgid "Number"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:336
+msgid "Infinite Load"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:351
+msgid "Event"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-blog-options.php:354
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:39
+msgid "Button"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:59
+msgid "Author Bio"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:96
+msgid "Tags"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:112
+msgid "Related Posts"
+msgstr ""
+
+#: inc/customizer/options/content/class-webshop-customize-single-post-options.php:132
+msgid "Columns"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:38
+msgid "Copyright"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:39
+msgid "Available Placeholders: {copyright} {site-title} {year} {theme-credit}"
+msgstr ""
+
+#. translators: 1: Copyright, 2: Site title, 3: Current year, 4: Theme credit
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:47
+#: inc/structure/footer.php:145
+msgid "%1$s %2$s %3$s | %4$s"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:68
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:89
+msgid "Logos"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:76
+msgid "Label"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:90
+msgid "Suitable for image with payment gateways logo collection"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:117
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:112
+msgid "Text Color"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-bar-options.php:126
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:122
+msgid "Link Color"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:72
+msgid "Footer Widget"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:102
+msgid "Heading Color"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:132
+msgid "List Link Color"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-footer-column-options.php:141
+msgid "List Separator"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:47
+msgid "Dimension"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:63
+msgid "Width"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:84
+msgid "Height"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:105
+msgid "Roundness"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:126
+msgid "Icon Size"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:159
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:126
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:171
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:105
+msgid "Background"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:191
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:237
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:117
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:148
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:80
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:131
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:212
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:264
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:324
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:96
+msgid "Hover"
+msgstr ""
+
+#: inc/customizer/options/footer/class-webshop-customize-scroll-to-top-options.php:205
+msgid "Icon"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-colors-options.php:38
+msgid "Primary Colors"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-colors-options.php:48
+msgid "Primary Color"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-colors-options.php:58
+msgid "Base Color"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-container-options.php:40
+msgid "Container Width"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-container-options.php:56
+msgid "Sidebar Width"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:44
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:128
+msgid "No Sidebar"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:53
+msgid "Archive"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:64
+msgid "Page"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:79
+msgid "Centered"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:94
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-sidebar-layout-options.php:127
+#: inc/woocommerce/class-webshop-woocommerce.php:672
+msgid "WooCommerce Right Sidebar"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:43
+msgid "Body"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:218
+msgid "H1"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:295
+msgid "H2"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:372
+msgid "H3"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:449
+msgid "H4"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:521
+msgid "H5"
+msgstr ""
+
+#: inc/customizer/options/global/class-webshop-customize-typography-options.php:593
+msgid "H6"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:49
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:95
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:58
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:120
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:83
+msgid "Text"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:64
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:94
+msgid "Link"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:68
+msgid "https://example.com"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-header-button-options.php:77
+msgid "Open Link in a New Tab"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-page-header-options.php:57
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:55
+#: template-parts/product-searchform/product-searchform.php:26
+msgid "What are you looking for…"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:55
+#: template-parts/searchform/searchform.php:19
+msgid "Search &hellip;"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:74
+msgid "Account"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:94
+msgid "Cart"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:114
+msgid "Mini Cart"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:157
+msgid "Amount"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:172
+msgid "Number of Items"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-primary-header-options.php:187
+msgid "Wishlist"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:38
+msgid "Toggle Button"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:142
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:223
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:275
+msgid "Active"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:152
+msgid "Item Hover Background"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:180
+msgid "Menu"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:232
+msgid "Sub Menu"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-secondary-header-options.php:294
+msgid "Hamburger Icon"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:38
+msgid "Retina Logo"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:39
+msgid "Upload 2X times the size of your current logo. Eg: If your current logo size is 115*50 then upload 230*100 sized logo."
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:50
+msgid "Logo Height"
+msgstr ""
+
+#: inc/customizer/options/header/class-webshop-customize-site-identity-options.php:74
+msgid "Site Title"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-checkout-options.php:39
+msgid "Distraction-Free View"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:48
+msgid "Checkout Panel After Add to Cart"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:58
+#: inc/woocommerce/class-webshop-woocommerce.php:780
+msgid "Filter"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:68
+msgid "Product Result Count"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:77
+msgid "Product Box"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:91
+msgid "Style 1"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:92
+msgid "Style 2"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:100
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:73
+msgid "Sale Badge"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:117
+#: inc/woocommerce/class-webshop-woocommerce.php:560
+#: inc/woocommerce/class-webshop-woocommerce.php:610
+msgid "Sale!"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:135
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:93
+msgid "Position"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:139
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:97
+msgid "Over Image"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:153
+msgid "Product Elements"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:171
+msgid "Rating"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:172
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:278
+msgid "Price"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:173
+msgid "Add to Cart"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:230
+msgid "Image Alignment"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:233
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:248
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:62
+msgid "Left"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:234
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:249
+msgid "Center"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:235
+msgid "Full"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:245
+msgid "Content Alignment"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:288
+msgid "Sale Badge Text"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-shop-options.php:298
+msgid "Sale Badge Background"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:49
+msgid "Image Area Width"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:64
+msgid "Add to Cart Panel on Scroll"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:111
+msgid "Product Structure"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:126
+msgid "Product Meta Information"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:127
+msgid "Tabs"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:140
+msgid "Related Products"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:161
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:211
+msgid "Number of Products"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:181
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:231
+msgid "3"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:182
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:232
+msgid "4"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-single-product-options.php:190
+msgid "Upsell Products"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:58
+msgid "Alignment"
+msgstr ""
+
+#: inc/customizer/options/woocommerce/class-webshop-customize-woocommerce-store-notice-options.php:63
+msgid "Right"
+msgstr ""
+
+#: inc/customizer/override-defaults.php:55
+msgid "Products Per Row"
+msgstr ""
+
+#: inc/customizer/override-defaults.php:64
+msgid "Rows Per Page"
+msgstr ""
+
+#: inc/structure/content.php:247
+msgid "You May Also Like"
+msgstr ""
+
+#: inc/structure/footer.php:153
+msgid "WebShop -  Complete Package for Your eCommerce Site."
+msgstr ""
+
+#: inc/structure/footer.php:154
+msgid "Built with WebShop by ThemeGrill"
+msgstr ""
+
+#: inc/structure/header.php:252
+msgid "My Account"
+msgstr ""
+
+#: inc/structure/header.php:254
+msgid "Login/Register"
+msgstr ""
+
+#: inc/template-functions.php:169
+msgid "All posts loaded!"
+msgstr ""
+
+#: inc/template-tags.php:53
+msgid "Search Results for"
+msgstr ""
+
+#: inc/template-tags.php:123
+msgid "Posted by"
+msgstr ""
+
+#: inc/template-tags.php:195
+msgid "Leave a Comment"
+msgstr ""
+
+#: inc/template-tags.php:195
+msgid "on "
+msgstr ""
+
+#: inc/template-tags.php:291
+msgid "Previous page"
+msgstr ""
+
+#: inc/template-tags.php:292
+msgid "Next page"
+msgstr ""
+
+#: inc/template-tags.php:326
+msgid "Load More"
+msgstr ""
+
+#. Translators: 1: Cart items number.
+#: inc/woocommerce/class-webshop-woocommerce.php:362
+msgid "%d item "
+msgid_plural "%d items "
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:385
+msgid "View your shopping cart"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:561
+msgid "Sale"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:572
+msgid "Product on sale"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:674
+msgid "Widgets added here will appear on the right sidebar of the WooCommerce pages."
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:684
+#: inc/woocommerce/class-webshop-woocommerce.php:745
+msgid "Shop Filters"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:686
+msgid "This sidebar will show product filters on shop."
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:746
+#: sidebar.php:34
+msgid "Click here to add widgets for this area"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:939
+msgid "Continue Shopping"
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:944
+msgid "Item added to cart."
+msgstr ""
+
+#: inc/woocommerce/class-webshop-woocommerce.php:950
+msgid "Checkout"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Gutenberg Block / Page Builder (WebShop)"
+msgstr ""
+
+#: searchform.php:25
+#: searchform.php:48
+#: template-parts/product-searchform/product-searchform.php:33
+#: template-parts/searchform/searchform.php:26
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:37
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr ""
+
+#: searchform.php:59
+#: template-parts/product-searchform/product-searchform.php:43
+#: template-parts/searchform/searchform.php:34
+#: woocommerce/product-searchform.php:30
+msgctxt "submit button"
+msgid "Search"
+msgstr ""
+
+#: template-parts/content/content-none.php:17
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content/content-none.php:27
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content/content-none.php:40
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content/content-none.php:47
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content/content-page.php:32
+#: template-parts/entry/entry-meta.php:62
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/entry/entry-content.php:22
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/entry/entry-content.php:38
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/entry/entry-post-navigation.php:16
+msgid "Post navigation"
+msgstr ""
+
+#: template-parts/entry/entry-post-navigation.php:51
+msgctxt "Previous post link"
+msgid "Previous"
+msgstr ""
+
+#: template-parts/entry/entry-post-navigation.php:87
+msgctxt "Next post link"
+msgid "Next"
+msgstr ""
+
+#: woocommerce/product-searchform.php:24
+msgid "Search for:"
+msgstr ""
+
+#: woocommerce/product-searchform.php:28
+msgid "Search products&hellip;"
+msgstr ""

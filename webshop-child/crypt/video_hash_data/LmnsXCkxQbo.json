@@ -1,0 +1,106 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "qbWBLm7XmCNq1iymqTBafHxj1ZI",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "HcLaxCvIYwOYDS4wbyVm_uH-o-k",
+      "id": "LmnsXCkxQbo",
+      "snippet": {
+        "publishedAt": "2025-05-06T15:07:35Z",
+        "channelId": "UCIwe4UzStueXw9q73wwxGKA",
+        "title": "Двохкомпонентна прес-форма на ручки || МІ-ПРОМ  #обладнання #мі_пром #роботи #Україна",
+        "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nТелеграм: https://t.me/mi_prom_sales\nСайт: https://mi-prom.com.ua\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nПрес-форма – складний металевий пристрій для лиття пластмасових виробів. Прес-форма для виробництва пластикових деталей встановлюється на термопластавтомат і працює за принципом лиття під тиском.\n\nВикористовується прес-форма для виробництва різних виробів з полімерів. Майже всі пластмасові вироби виготовляються методом лиття під тиском на термопластавтоматах за допомогою ливарних прес-форм: кришки, одноразовий посуд, цебра та ящики, контейнери харчові, меблева фурнітура, дюбелі, розетки, деталі автомобілів та багато іншого.\n\nОсновні частини прес-форми для лиття пластмас – матриця та пуансон, в яких формується необхідний виріб. Також для виготовлення прес-форми використовуються безліч компонентів: штовхачі, колонки, втулки, напрямні, плити, знаки, нагрівачі та інше. Для гарячеканальних прес-форм ще потрібний контролер – блок управління температурами.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LmnsXCkxQbo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LmnsXCkxQbo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LmnsXCkxQbo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LmnsXCkxQbo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LmnsXCkxQbo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "МІ-ПРОМ",
+        "tags": [
+          "обладнання",
+          "Чілер",
+          "допоміжне обладнання SHINI",
+          "регулятор потоку води",
+          "робот маніпулятор",
+          "металосепаратор",
+          "масляний термостат",
+          "об'ємний дозатор",
+          "ваговий дозатор",
+          "пресс форми для лиття пластмас",
+          "екструзійно-видувні машини",
+          "гранулятори",
+          "стрічкові конвеєри",
+          "Мі-Пром",
+          "купити термопластавтомат",
+          "Хмельницький",
+          "speed pack 260",
+          "machine injection plastique",
+          "Чілер industrial Frigo",
+          "Industrial Frigo",
+          "shorts",
+          "plastics pumps moulds",
+          "makeup compact moulds",
+          "closures moulds"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "uk",
+        "localized": {
+          "title": "Двохкомпонентна прес-форма на ручки || МІ-ПРОМ  #обладнання #мі_пром #роботи #Україна",
+          "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nТелеграм: https://t.me/mi_prom_sales\nСайт: https://mi-prom.com.ua\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nПрес-форма – складний металевий пристрій для лиття пластмасових виробів. Прес-форма для виробництва пластикових деталей встановлюється на термопластавтомат і працює за принципом лиття під тиском.\n\nВикористовується прес-форма для виробництва різних виробів з полімерів. Майже всі пластмасові вироби виготовляються методом лиття під тиском на термопластавтоматах за допомогою ливарних прес-форм: кришки, одноразовий посуд, цебра та ящики, контейнери харчові, меблева фурнітура, дюбелі, розетки, деталі автомобілів та багато іншого.\n\nОсновні частини прес-форми для лиття пластмас – матриця та пуансон, в яких формується необхідний виріб. Також для виготовлення прес-форми використовуються безліч компонентів: штовхачі, колонки, втулки, напрямні, плити, знаки, нагрівачі та інше. Для гарячеканальних прес-форм ще потрібний контролер – блок управління температурами."
+        },
+        "defaultAudioLanguage": "uk"
+      },
+      "contentDetails": {
+        "duration": "PT2M1S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "creativeCommon",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "89",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "Guo2sXFDmDyj37yIO8TncmwFtOM",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "DzBt7OlBb96ZPkX57FCwLhJajS4",
+      "id": "jvyguf01qzw",
+      "snippet": {
+        "publishedAt": "2024-07-15T11:19:47Z",
+        "channelId": "UCIwe4UzStueXw9q73wwxGKA",
+        "title": "IML етикетування || МІ-ПРОМ",
+        "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nСайт: https://mi-prom.com.ua\nТелеграм: https://t.me/mi_prom_sales\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nКомпанія МІ-ПРОМ надає велику кількість обладнання для лиття пластмас. Ми постачаємо усе необхідне для Вашого виробництва пластикових деталей. Постачаємо все \"під ключ\". Повний спект послуг:\n- Аналіз та рішення\n- Поставка\n- Монтаж\n- Запуск\n- Навчання\n- Гарантія та подальший сервіс\n \n1) Термопластавтомати\n2) Вертикальні термопластавтомати\n3) Електричні термопластавтомати\n4) Проектування та виготовлення прес форм \n5) Чіллери\n6) Допоміжне обладнання SHINI\n7) Екструзійно-видувні машини\n8) Гранулятори\n9) Роботи та конвейєри \n\nСпівпрацює з багатьма топовими виробниками:\n1) CHEN HSONG \n2) SHINI \n3) INDUSTRIAL FRIGO\n4) WELLIH\n5) MULTIPLAS\n6) LESHAN",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jvyguf01qzw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jvyguf01qzw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jvyguf01qzw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jvyguf01qzw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "МІ-ПРОМ",
+        "tags": [
+          "лиття пластмас",
+          "роботи",
+          "конвєрні стрічки",
+          "прес-форми",
+          "мі-пром",
+          "термопластавтомат",
+          "Чілер",
+          "допоміжне обладнання SHINI",
+          "регулятор потоку води",
+          "ВЕРТИКАЛЬНИЙ МІКСЕР ДЛЯ ПЛАСТМАС ТА БАРВНИКІВ",
+          "робот маніпулятор",
+          "металосепаратор",
+          "масляний термостат",
+          "регулятор температури",
+          "об'ємний дозатор",
+          "ваговий дозатор",
+          "дробарка",
+          "бункерна сушка",
+          "пресс форми для лиття пластмас",
+          "екструзійно-видувні машини",
+          "гранулятори",
+          "стрічкові конвеєри",
+          "Хмельницький",
+          "machine injection plastique"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "uk",
+        "localized": {
+          "title": "IML етикетування || МІ-ПРОМ",
+          "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nСайт: https://mi-prom.com.ua\nТелеграм: https://t.me/mi_prom_sales\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nКомпанія МІ-ПРОМ надає велику кількість обладнання для лиття пластмас. Ми постачаємо усе необхідне для Вашого виробництва пластикових деталей. Постачаємо все \"під ключ\". Повний спект послуг:\n- Аналіз та рішення\n- Поставка\n- Монтаж\n- Запуск\n- Навчання\n- Гарантія та подальший сервіс\n \n1) Термопластавтомати\n2) Вертикальні термопластавтомати\n3) Електричні термопластавтомати\n4) Проектування та виготовлення прес форм \n5) Чіллери\n6) Допоміжне обладнання SHINI\n7) Екструзійно-видувні машини\n8) Гранулятори\n9) Роботи та конвейєри \n\nСпівпрацює з багатьма топовими виробниками:\n1) CHEN HSONG \n2) SHINI \n3) INDUSTRIAL FRIGO\n4) WELLIH\n5) MULTIPLAS\n6) LESHAN"
+        },
+        "defaultAudioLanguage": "uk"
+      },
+      "contentDetails": {
+        "duration": "PT57S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "creativeCommon",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2402",
+        "likeCount": "6",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

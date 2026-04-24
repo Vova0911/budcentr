@@ -1,0 +1,48 @@
+*** WebShop Changelog ***
+2023-03-29 - version 1.1.0
+* Feature - Header wishlist icon enable option.
+* Fix     - Spacing issue in WooCommerce blocks.
+* Tweak   - Support for YITH WooCommerce wishlist.
+* Tweak   - Updated WooCommerce template files.
+
+2022-05-23 - version 1.0.9
+* Fix - Issue while pasting color value on customizer color control.
+
+2022-05-04 - version 1.0.8
+* Fix - WooCommerce Product Categories List block design issue.
+* Fix - Breadcrumb schema error.
+
+2022-04-18 - version 1.0.7
+* Fix     - Issue on Filter Product by Attribute dropdown display.
+* Feature - Product layout style option.
+* Tweak   - Provide filters on static strings.
+
+2022-04-08 - version 1.0.6
+* Fix - Issue on wide width column while inside full width column.
+* Fix - Sidebar layout design issue on mobile screen while pagination disabled.
+
+2022-03-29 - version 1.0.5
+* Feature - Footer column layout option.
+* Fix     - Issue on Style Customizer addon of Everest Forms plugin.
+* Fix     - Tag description displaying twice on Archive pages.
+* Fix     - Border color for outline button block.
+
+2022-02-28 - version 1.0.4
+* Tweak - Provide filters on various static strings.
+* Fix   - Shipping label word-break issue on WooCommerce pages.
+
+2022-01-25 - version 1.0.3
+* Fix - Height of Widget title's left line issue.
+* Add - Global customizer typography options. 
+
+2021-10-18 - version 1.0.2
+* Fix   - Misaligned breadcrumb on small devices.
+* Tweak - Remove outline on link click.
+* Fix   - Color opacity option in customizer not working properly.
+* Tweak - Remove WP Editor default p tag.
+
+2021-09-21 - version 1.0.1
+* Tweak - Added Woo Header for automatic theme update.
+
+2021-09-17 - version 1.0.0
+* Initial release

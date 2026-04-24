@@ -1,0 +1,106 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "Dz9jGaQ4VsRHv5HeDtl_ruEPAjM",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "K6VphY95mSjqCxqsFN8zblL3ivw",
+      "id": "mrAmMXfsFF4",
+      "snippet": {
+        "publishedAt": "2025-05-05T14:38:55Z",
+        "channelId": "UCIwe4UzStueXw9q73wwxGKA",
+        "title": "Автоматична лінія розливу рідини в каністри || МІ-ПРОМ  #обладнання #мі_пром",
+        "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nТелеграм: https://t.me/mi_prom_sales\nСайт: https://mi-prom.com.ua\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nАвтоматична лінія розливу - обов'язковий пункт для автоматизації виробництва в сфері хімічної та харчової  промисловість. Це автоматизовані або напівавтоматизовані виробничі комплекси, призначені для дозування та фасування рідин або напіврідких продуктів у споживчу тару.\n\nЛінія закручування - обладнання для закоркування пробок, кришок та подібних елементів на пластиковій тарі, зокрема пляшках, флаконах, каністрах тощо.\n\nЛінія етикетування - обладнання для нанесення етикетки на готову продукцію, відповідно по заданим параметрам. Використовується для маркування таких тар, як флакони, каністри, пляшки тощо.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mrAmMXfsFF4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mrAmMXfsFF4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mrAmMXfsFF4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mrAmMXfsFF4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mrAmMXfsFF4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "МІ-ПРОМ",
+        "tags": [
+          "обладнання",
+          "Чілер",
+          "допоміжне обладнання SHINI",
+          "регулятор потоку води",
+          "робот маніпулятор",
+          "металосепаратор",
+          "масляний термостат",
+          "об'ємний дозатор",
+          "ваговий дозатор",
+          "пресс форми для лиття пластмас",
+          "екструзійно-видувні машини",
+          "гранулятори",
+          "стрічкові конвеєри",
+          "Мі-Пром",
+          "купити термопластавтомат",
+          "Хмельницький",
+          "speed pack 260",
+          "machine injection plastique",
+          "Чілер industrial Frigo",
+          "Industrial Frigo",
+          "shorts",
+          "plastics pumps moulds",
+          "makeup compact moulds",
+          "closures moulds"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "uk",
+        "localized": {
+          "title": "Автоматична лінія розливу рідини в каністри || МІ-ПРОМ  #обладнання #мі_пром",
+          "description": "New telegram link: https://t.me/+Q04pVJfOy7djMTUy Посилання:\nІнстаграм: https://instagram.com/mi.prom.khm/\nТелеграм: https://t.me/mi_prom_sales\nСайт: https://mi-prom.com.ua\n\nКонтактна інформація:\n096 120 20 00\n068 120 20 00\n\nАвтоматична лінія розливу - обов'язковий пункт для автоматизації виробництва в сфері хімічної та харчової  промисловість. Це автоматизовані або напівавтоматизовані виробничі комплекси, призначені для дозування та фасування рідин або напіврідких продуктів у споживчу тару.\n\nЛінія закручування - обладнання для закоркування пробок, кришок та подібних елементів на пластиковій тарі, зокрема пляшках, флаконах, каністрах тощо.\n\nЛінія етикетування - обладнання для нанесення етикетки на готову продукцію, відповідно по заданим параметрам. Використовується для маркування таких тар, як флакони, каністри, пляшки тощо."
+        },
+        "defaultAudioLanguage": "uk"
+      },
+      "contentDetails": {
+        "duration": "PT55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "creativeCommon",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "54",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

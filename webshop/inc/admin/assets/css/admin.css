@@ -1,0 +1,152 @@
+.appearance_page_webshop-options .wrap {
+	margin-top: 0;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+.appearance_page_webshop-options #wpcontent {
+	padding: 0;
+}
+
+.appearance_page_webshop-options #wpbody-content .metabox-holder {
+	padding: 0;
+}
+
+.ws-container {
+	max-width: 1150px;
+	margin: 0 auto;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.ws-container a {
+	text-decoration: none;
+	font-size: 13px;
+}
+
+.ws-container ul {
+	margin: 0;
+	padding: 0;
+}
+
+.ws-container .postbox {
+	box-shadow: 0 0 0 1px rgba(200, 215, 225, 0.5), 0 1px 2px #DDD;
+	border: 0;
+	min-width: initial;
+	margin-bottom: 40px;
+}
+
+.ws-container .postbox .hndle {
+	cursor: inherit;
+	border-bottom: 1px solid #ccd0d4;
+	padding-top: 12px;
+	padding-bottom: 12px;
+}
+
+.ws-container .postbox .hndle .dashicons {
+	padding-right: 5px;
+}
+
+.ws-header {
+	background-color: #fff;
+	text-align: center;
+	box-shadow: 0 1px 0 rgba(200, 215, 225, 0.5), 0 1px 2px #DDD;
+	margin-bottom: 40px;
+	padding: 20px;
+}
+
+.ws-header > .ws-container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.ws-header .ws-title {
+	display: flex;
+	align-items: center;
+}
+
+.ws-header .ws-title + div {
+	float: right;
+	align-items: center;
+}
+
+.ws-header .ws-title + div a {
+	display: inline-block;
+	margin: 0 10px;
+	vertical-align: middle;
+}
+
+.ws-version {
+	color: #000;
+	margin-left: 5px;
+	background: #efefef;
+	padding: 1px 3px;
+}
+
+.ws-quick-settings-section > ul {
+	padding: 32px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	grid-gap: 24px;
+}
+
+.ws-quick-settings-section > ul li {
+	margin: 0;
+}
+
+.ws-quick-settings-section > ul li a {
+	display: grid;
+	place-items: center;
+	padding: 20px 0;
+	border: 1px solid #e7e7e9;
+}
+
+.ws-quick-settings-section > ul li a span {
+	font-size: 30px;
+	width: 30px;
+	height: 30px;
+}
+
+.ws-quick-settings-section > ul li a h4 {
+	color: #000;
+	font-weight: 400;
+	font-size: 14px;
+	margin-bottom: 0;
+}
+
+.col-70 .postbox .hndle {
+	padding-left: 32px;
+}
+
+@media (min-width: 768px) {
+	.col-70 {
+		float: left;
+		width: 70%;
+		box-sizing: border-box;
+		padding-right: 20px;
+	}
+	.col-30 {
+		float: left;
+		width: 30%;
+		box-sizing: border-box;
+		padding-left: 20px;
+	}
+}
+
+@media screen and (max-width: 767px) {
+	.ws-header {
+		margin: 20px;
+	}
+	.ws-header > .ws-container {
+		display: block;
+	}
+	.ws-header .ws-title {
+		justify-content: center;
+	}
+	.ws-header .ws-title + div {
+		float: none;
+	}
+}
+
+/*# sourceMappingURL=admin.css.map */

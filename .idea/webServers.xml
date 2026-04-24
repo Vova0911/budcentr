@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="b35a2d37-f1a9-4938-95be-42d835afec9d" name="Mi-prom" url="http://62.204.42.225">
+        <fileTransfer rootFolder="/dev.miprom.com.ua/wp-content/themes" accessType="FTPS" host="62.204.42.225" port="21">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
